@@ -2,42 +2,58 @@
 
 Mechanical Engineering student at George Mason University with an Aerospace concentration.
 
-## About Me
-- 🎓 B.S. Mechanical Engineering (Aerospace Concentration)
-- 📍 Reston, Virginia
-- 🤖 Interested in Robotics, Aerospace, Autonomous Systems and AI
-- 🔧 Engineering Intern at M.C. Dean (Micron Semiconductor Project)
-- 🚀 Former FIRST Robotics Competition Team 611 member
+I'm passionate about robotics, autonomous systems, aerospace engineering, and intelligent manufacturing. I enjoy designing mechanical systems, building prototypes, and solving real-world engineering problems.
+
+## Education
+
+**George Mason University**
+- B.S. Mechanical Engineering
+- Aerospace Concentration
+- Expected Graduation: Fall 2026
+
+## Experience
+
+### Engineering Intern | M.C. Dean
+- Semiconductor facility engineering
+- Equipment installation and commissioning
+- Electrical and mechanical system verification
+- Construction quality inspections
+- Technical documentation
+
+### Robotics Intern | Teleworker AI
+- Robotics hardware integration
+- Mechanical prototyping
+- Testing and validation
 
 ## Technical Skills
 
-**CAD**
-- CATIA
-- Fusion 360
-- Onshape
-
-**Programming**
-- Python
-- Java
-- MATLAB
-
-**Engineering**
-- Mechanical Design
-- Manufacturing
-- Mechatronics
-- Robotics
+- CAD: CATIA, Fusion 360, Onshape
 - PCB Design
+- Mechanical Design
+- Robotics
+- Manufacturing
+- Microsoft Excel
+- Bluebeam
+- Smartsheet
 - LabVIEW
 
-## Current Projects
+## Certifications
 
-- UAV Gas Detection System (Senior Capstone)
-- Robotics Portfolio
-- FIRST Robotics Archive
+- OSHA 10
+- NFPA 70E
 
-## Contact
+## Interests
 
-- LinkedIn: www.linkedin.com/in/kirill-petrunko-42a908234/
+- Robotics
+- Aerospace
+- Autonomous Vehicles
+- Manufacturing Automation
+- AI for Robotics
+
+## Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/kirill-petrunko-42a908234/
 
 ---
-Always learning. Always building.
+
+⭐ I'm currently building engineering projects that combine robotics, automation, and aerospace technologies.
