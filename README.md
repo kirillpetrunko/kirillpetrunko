@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Kirill Petrunko 👋
 
-<!--
-**kirillpetrunko/kirillpetrunko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Engineering student at George Mason University with an Aerospace concentration.
 
-Here are some ideas to get you started:
+## About Me
+- 🎓 B.S. Mechanical Engineering (Aerospace Concentration)
+- 📍 Reston, Virginia
+- 🤖 Interested in Robotics, Aerospace, Autonomous Systems and AI
+- 🔧 Engineering Intern at M.C. Dean (Micron Semiconductor Project)
+- 🚀 Former FIRST Robotics Competition Team 611 member
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+**CAD**
+- CATIA
+- Fusion 360
+- Onshape
+
+**Programming**
+- Python
+- Java
+- MATLAB
+
+**Engineering**
+- Mechanical Design
+- Manufacturing
+- Mechatronics
+- Robotics
+- PCB Design
+- LabVIEW
+
+## Current Projects
+
+- UAV Gas Detection System (Senior Capstone)
+- Robotics Portfolio
+- FIRST Robotics Archive
+
+## Contact
+
+- LinkedIn: www.linkedin.com/in/kirill-petrunko-42a908234/
+
+---
+Always learning. Always building.
